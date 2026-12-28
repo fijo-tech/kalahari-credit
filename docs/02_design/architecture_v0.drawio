@@ -1,0 +1,56 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="18EjvPHJrlUp-pZeocZW">
+    <mxGraphModel dx="740" dy="607" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="09-NFdQML9dkryBsM4pD-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Loan system (~9,000 loans)" vertex="1">
+          <mxGeometry height="60" width="120" x="140" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="09-NFdQML9dkryBsM4pD-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Branch Excel files (6 branches)" vertex="1">
+          <mxGeometry height="60" width="120" x="140" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="09-NFdQML9dkryBsM4pD-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Fabric Lakehouse: raw → clean → gold" vertex="1">
+          <mxGeometry height="70" width="120" x="320" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="09-NFdQML9dkryBsM4pD-4" edge="1" parent="1" source="09-NFdQML9dkryBsM4pD-1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="09-NFdQML9dkryBsM4pD-3" value="">
+          <mxGeometry relative="1" width="140" as="geometry">
+            <Array as="points" />
+            <mxPoint x="200" y="80" as="sourcePoint" />
+            <mxPoint x="340" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="09-NFdQML9dkryBsM4pD-5" edge="1" parent="1" source="09-NFdQML9dkryBsM4pD-2" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=-0.017;entryY=0.9;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryPerimeter=0;" target="09-NFdQML9dkryBsM4pD-3" value="">
+          <mxGeometry relative="1" width="140" as="geometry">
+            <Array as="points" />
+            <mxPoint x="270" y="160" as="sourcePoint" />
+            <mxPoint x="320" y="171" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="09-NFdQML9dkryBsM4pD-6" edge="1" parent="1" source="09-NFdQML9dkryBsM4pD-3" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" target="09-NFdQML9dkryBsM4pD-7" value="">
+          <mxGeometry relative="1" width="140" as="geometry">
+            <Array as="points" />
+            <mxPoint x="370" y="120" as="sourcePoint" />
+            <mxPoint x="510" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="09-NFdQML9dkryBsM4pD-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Power BI board pack (arrears by branch)" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="09-NFdQML9dkryBsM4pD-8" edge="1" parent="1" source="09-NFdQML9dkryBsM4pD-7" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" target="09-NFdQML9dkryBsM4pD-9" value="">
+          <mxGeometry relative="1" width="140" as="geometry">
+            <Array as="points" />
+            <mxPoint x="540" y="110" as="sourcePoint" />
+            <mxPoint x="680" y="115" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="09-NFdQML9dkryBsM4pD-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Board &amp;amp; CEO (Ndapewa)" vertex="1">
+          <mxGeometry height="60" width="120" x="650" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="09-NFdQML9dkryBsM4pD-10" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fillColor=#FFFFFF;fillStyle=solid;gradientColor=none;strokeColor=#FF0000;fontColor=#FF0000;" value="OPEN QUESTION: Board says data must not leave Namibia. No Fabric region in Namibia (nearest: South Africa North). Must agree before building." vertex="1">
+          <mxGeometry height="130" width="120" x="320" y="170" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
